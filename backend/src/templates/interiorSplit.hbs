@@ -1,0 +1,25 @@
+<Split Direction="{{direction}}">
+	{{#if splitType}}
+	<Type>{{splitType}}</Type>
+	{{/if}}
+	{{#if position}}
+	<Position>{{position}}</Position>
+	{{/if}}
+	{{#if relative}}
+	<Relative>{{relative}}</Relative>
+	{{/if}}
+	<Open1>
+		{{#if open1.split}}
+		{{> interiorSplit open1.split}}
+		{{else}}
+		<Type>{{open1.type}}</Type>
+		{{/if}}
+	</Open1>
+	<Open2>
+		{{#if open2.split}}
+		{{> interiorSplit open2.split}}
+		{{else}}
+		<Type>{{open2.type}}</Type>
+		{{/if}}
+	</Open2>
+</Split>

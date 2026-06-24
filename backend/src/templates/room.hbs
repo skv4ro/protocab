@@ -1,0 +1,40 @@
+<Room>
+	<RoomProperties>
+		<Room>
+			<General>
+				<Name>{{name}}</Name>
+				<Description>{{description}}</Description>
+				<Type>Room</Type>
+			</General>
+			<Finishes>
+				<Finish>
+					<Exterior>System Floral White</Exterior>
+				</Finish>
+			</Finishes>
+			<Parameters>
+				<Parameter>
+					<Name>ApplyBead</Name>
+					<Description>Bead Doors?</Description>
+					<Type>B</Type>
+					<Value>0</Value>
+					<Style>Attribute</Style>
+				</Parameter>
+				<Parameter>
+					<Name>ROOM</Name>
+					<Type>I</Type>
+					<Value>1</Value>
+				</Parameter>
+				<Parameter>
+					<Name>REPDBID</Name>
+					<Type>I</Type>
+					<Value>1</Value>
+				</Parameter>
+			</Parameters>
+		</Room>
+	</RoomProperties>
+	<Walls>
+		{{#each walls}}
+		{{> wall}}
+		{{/each}}
+	</Walls>
+</Room>

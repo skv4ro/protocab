@@ -1,0 +1,25 @@
+<Wall>
+	<Number>{{number}}</Number>
+	<Description>{{description}}</Description>
+	<Position>
+		<StartX>{{startX}}</StartX>
+		<StartY>{{startY}}</StartY>
+		<Angle>{{angle}}</Angle>
+		<EndX>{{endX}}</EndX>
+		<EndY>{{endY}}</EndY>
+		<LeftWallNumber>{{leftWallNumber}}</LeftWallNumber>
+	</Position>
+	<Type>Standard</Type>
+	<Dimensions>
+		<Length>{{length}}</Length>
+		<Height>{{height}}</Height>
+		<Soffit>{{soffit}}</Soffit>
+		<Thick>{{thick}}</Thick>
+		<VaultHeight>{{vaultHeight}}</VaultHeight>
+	</Dimensions>
+	<Assemblies>
+		{{#each assemblies}}
+		{{> assembly}}
+		{{/each}}
+	</Assemblies>
+</Wall>

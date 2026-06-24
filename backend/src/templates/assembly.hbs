@@ -1,0 +1,101 @@
+<Assembly>
+	<Catalog>{{catalog}}</Catalog>
+	<Properties>
+		<General>
+			<Name>{{name}}</Name>
+			<Description>{{description}}</Description>
+			<Size>
+				<Width>{{width}}</Width>
+				<Height>{{height}}</Height>
+				<Depth>{{depth}}</Depth>
+			</Size>
+		</General>
+		{{#if caseMaterial}}
+		<Materials>
+			<BaseMaterialSchedules>
+				<Standard>{{caseMaterial}}</Standard>
+				<ExposedInterior>{{caseMaterial}}</ExposedInterior>
+			</BaseMaterialSchedules>
+		</Materials>
+		{{/if}}
+		{{#if pullSchedule}}
+		<Hardware>
+			<PullSchedule>{{pullSchedule}}</PullSchedule>
+		</Hardware>
+		{{/if}}
+		{{#if doorMaterial}}
+		<Doors>
+			<All>
+				{{#if doorStyle}}<Style>{{doorStyle}}</Style>{{/if}}
+				<Material>{{doorMaterial}}</Material>
+				<Catalog>Door</Catalog>
+			</All>
+			<Base>
+				{{#if doorStyle}}<Style>{{doorStyle}}</Style>{{/if}}
+				<Material>{{doorMaterial}}</Material>
+				<Catalog>Door</Catalog>
+			</Base>
+			<Drawer>
+				{{#if doorStyle}}<Style>{{doorStyle}}</Style>{{/if}}
+				<Material>{{doorMaterial}}</Material>
+				<Catalog>Door</Catalog>
+			</Drawer>
+			<BaseEP>
+				{{#if doorStyle}}<Style>{{doorStyle}}</Style>{{/if}}
+				<Material>{{doorMaterial}}</Material>
+				<Catalog>Door</Catalog>
+			</BaseEP>
+		</Doors>
+		{{/if}}
+		{{#if toeHeight}}
+		<Toe>
+			<ToeHeight>{{toeHeight}}</ToeHeight>
+		</Toe>
+		{{/if}}
+	</Properties>
+	<Position>
+		<X>{{positionX}}</X>
+		<Y>{{positionY}}</Y>
+		{{#if positionZ}}<Z>{{positionZ}}</Z>{{/if}}
+	</Position>
+	{{#if sections.length}}
+	<Sections>
+		{{#each sections}}
+		<Section Side="{{side}}" Type="{{type}}">
+			{{#if interiorSplit}}
+			{{> interiorSplit interiorSplit}}
+			{{else}}
+			<Face>
+				<Type>{{faceType}}</Type>
+				{{#if hinge}}
+				<Door>
+					<Hinge>{{hinge}}</Hinge>
+				</Door>
+				{{/if}}
+				{{#if pulls}}
+				<Pulls>
+					{{#if pulls.rotatePull}}
+					<RotatePull>yes</RotatePull>
+					{{/if}}
+					{{#if pulls.offsetVertical}}
+					<Offset>
+						<Vertical>{{pulls.offsetVertical}}</Vertical>
+					</Offset>
+					{{/if}}
+				</Pulls>
+				{{/if}}
+			</Face>
+			{{/if}}
+		</Section>
+		{{/each}}
+	</Sections>
+	{{/if}}
+	{{#if outputModifications}}
+	<Modifications>
+		<DefaultAssembly>
+			<RemoveShapeTemplates>1</RemoveShapeTemplates>
+			<RemoveUserModifiedParameters>1</RemoveUserModifiedParameters>
+		</DefaultAssembly>
+	</Modifications>
+	{{/if}}
+</Assembly>

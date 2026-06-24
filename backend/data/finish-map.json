@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "prodboard": "0344 BS",
+      "cv": "0344-BS-ceresna-DTD-18,2mm"
+    },
+    {
+      "prodboard": "8685 BS",
+      "cv": "8685-BS-dub-bardolino-prirodny-DTD-18,2mm"
+    },
+    {
+      "prodboard": "0134 BS",
+      "cv": "0134-BS-slnecny-svit-DTD-18,2mm"
+    }
+  ],
+  "pulls": [
+    {
+      "prodboard": "Campana",
+      "cv": "Madlo-U09-R9-150"
+    },
+    {
+      "prodboard": "UKW 7",
+      "cv": "UKW 7"
+    }
+  ],
+  "textures": [
+    {
+      "prodboard": "y",
+      "cv": "Horizontální textura"
+    },
+    {
+      "prodboard": "n",
+      "cv": "Vertikální textura"
+    }
+  ]
+}

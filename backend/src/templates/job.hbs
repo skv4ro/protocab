@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Job Created="{{created}}">
+	<ProductVersion>2025</ProductVersion>
+	<Unit>{{unit}}</Unit>
+	<Properties>
+		<Job>
+			<Information>
+				<Job>
+					<Name>{{job.name}}</Name>
+					<Description>{{job.description}}</Description>
+					{{#if job.purchaseOrder}}
+					<PurchaseOrder>{{job.purchaseOrder}}</PurchaseOrder>
+					{{/if}}
+				</Job>
+			</Information>
+		</Job>
+		<Customer>
+			{{#if job.customerName}}<Name>{{job.customerName}}</Name>{{/if}}
+			{{#if job.customerPhone}}<Phone>{{job.customerPhone}}</Phone>{{/if}}
+			{{#if job.customerEmail}}<Email>{{job.customerEmail}}</Email>{{/if}}
+		</Customer>
+		<ShipTo></ShipTo>
+	</Properties>
+	<Properties>
+		<Room>
+			<Finishes>
+				<Finish>
+					<Interior>* White Melamine</Interior>
+					<Exterior>System Cadet Grey</Exterior>
+				</Finish>
+			</Finishes>
+			<Attributes>
+				<Parameter>
+					<Name>ApplyBead</Name>
+					<Description>Bead Doors?</Description>
+					<Type>B</Type>
+					<Value>0</Value>
+					<Style>Attribute</Style>
+				</Parameter>
+				<Parameter>
+					<Name>ROOM</Name>
+					<Type>I</Type>
+					<Value>1</Value>
+				</Parameter>
+			</Attributes>
+		</Room>
+		<Cabinet></Cabinet>
+	</Properties>
+	<Rooms>
+		{{#each rooms}}
+		{{> room}}
+		{{/each}}
+	</Rooms>
+</Job>

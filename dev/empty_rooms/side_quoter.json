@@ -1,0 +1,146 @@
+{
+  "header": {
+    "guid": "YwMafT0Ql0eDDCFQ1HPwA",
+    "planner": {
+      "name": "Kitchen",
+      "isObsolete": false
+    },
+    "instance": "test",
+    "links": [
+      {
+        "code": "edit",
+        "url": "https://planner.prodboard.com/opc/test#YwMafT0Ql0eDDCFQ1HPwA"
+      }
+    ],
+    "number": " planiosa-260612-2",
+    "status": 0,
+    "assignedTo": {
+      "name": "admin",
+      "email": "admin@prodboard.sk"
+    },
+    "subdivision": 297,
+    "updatedAt": "2026-06-12T12:13:56Z",
+    "createdAt": "2026-06-12T12:05:05Z",
+    "files": [
+      "opc/picture/2131a378-3762-4fcb-b204-0fe0897bab9b/Overview.png",
+      "opc/picture/1e9fcf60-7782-4dc7-8411-a5a7b8b98ce6/Plan.png"
+    ],
+    "total": 0,
+    "fullPriceTotal": 0,
+    "tags": [],
+    "activeJobs": [],
+    "currency": 978
+  },
+  "version": "72d9192f-eaf9-42c8-bbcf-0d3ed7e6c9ba",
+  "specification": {
+    "basket": [],
+    "views": [],
+    "design": {
+      "indexes": {}
+    },
+    "catalogs": [],
+    "environment": {
+      "type": "room",
+      "plan": {
+        "height": 2800,
+        "hideCeiling": false,
+        "template": {
+          "id": "side_quoter",
+          "rotation": 0,
+          "flip": [],
+          "params": {
+            "a": 3500,
+            "ab1": 1000,
+            "ab2": 600,
+            "b": 2000,
+            "bc1": 600,
+            "bc2": 1000
+          },
+          "segments": [
+            {
+              "visible": true,
+              "decor": null
+            },
+            {
+              "visible": true,
+              "decor": null
+            },
+            {
+              "visible": true,
+              "decor": null
+            },
+            {
+              "visible": true,
+              "decor": null
+            },
+            {
+              "visible": true,
+              "decor": null
+            },
+            {
+              "visible": true,
+              "decor": null
+            },
+            {
+              "visible": true,
+              "decor": null
+            },
+            {
+              "visible": true,
+              "decor": null
+            }
+          ]
+        }
+      },
+      "lighting": {
+        "profile": 0,
+        "outdoor": 0,
+        "indoor": 0,
+        "profiles": {
+          "plan": {
+            "indoor": {
+              "power": 400,
+              "temperature": 6000,
+              "count": 1
+            },
+            "outdoor": {
+              "profile": "ambient",
+              "intensity": 0.25,
+              "daytime": 0.25,
+              "sunrise": 0
+            },
+            "environment": {
+              "intensity": 0.75
+            }
+          }
+        }
+      },
+      "wall": {
+        "value": {
+          "id": 4054,
+          "source": "build",
+          "code": " Cotton"
+        },
+        "color": "#FFFDF2"
+      },
+      "floor": {
+        "value": {
+          "id": 3994,
+          "source": "build",
+          "code": "Antique Marble"
+        }
+      },
+      "ceiling": {
+        "value": {
+          "id": 5152,
+          "source": "build",
+          "code": "Drywall"
+        }
+      }
+    },
+    "version": 1,
+    "options": [],
+    "modules": []
+  },
+  "invoices": []
+}

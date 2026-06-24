@@ -1,0 +1,30 @@
+{
+  "defaultCatalog": "1KS_kuchynske skrinky",
+  "entries": [
+    {
+      "prodboard": "S-1DV-1P",
+      "catalog": "1KS_kuchynske skrinky",
+      "cvName": "1KS_S-1DV-1P"
+    },
+    {
+      "prodboard": "S-1DV-3P",
+      "catalog": "1KS_kuchynske skrinky",
+      "cvName": "1KS_S-1DV-3P"
+    },
+    {
+      "prodboard": "S-DREZ-1DV-0P",
+      "catalog": "1KS_kuchynske skrinky",
+      "cvName": "1KS_S-DREZ-1DV-BEZ-P"
+    },
+    {
+      "prodboard": "S-1ZAS+2DV-1P",
+      "catalog": "1KS_kuchynske skrinky",
+      "cvName": "1KS_S-1ZAS+2DV-1P"
+    },
+    {
+      "prodboard": "S-3ZAS-111",
+      "catalog": "1KS_kuchynske skrinky",
+      "cvName": "1KS_S-3ZAS"
+    }
+  ]
+}
